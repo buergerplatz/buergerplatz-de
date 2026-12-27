@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#5f86e6">
+<title>Bürgerplatz Föhr</title>
+<meta name="description" content="Hier entsteht der Bürgerplatz für Föhr und seine zwölf Gemeinden.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235c8be6'/%3E%3Cpath d='M17 17h30v15a15 15 0 0 1-30 0z' fill='none' stroke='%230a1f8f' stroke-width='5'/%3E%3C/svg%3E">
+<style>
+  :root { --ink:#0a1f8f; --rule:rgba(10,31,143,.3); }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; min-height:100vh; min-height:100svh;
+    display:grid; grid-template-rows:1fr auto;
+    color:var(--ink); background:linear-gradient(100deg,#6a86ea,#5c96ea) fixed;
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased; line-height:1.45;
+  }
+  main {
+    width:100%; max-width:1120px; margin:0 auto; padding:40px 24px;
+    display:grid; gap:36px; align-content:center;
+  }
+  .mark { width:min(46vw,190px); height:auto; margin-left:-5%; }
+  .guide { stroke:var(--ink); stroke-opacity:.28; fill:none; }
+  .dash { stroke-dasharray:5 4; }
+  h1 { margin:0; font-size:clamp(42px,8vw,84px); line-height:1.02; letter-spacing:-.03em; font-weight:760; text-wrap:balance; }
+  .lead { margin:20px 0 0; max-width:30em; font-size:clamp(18px,2.2vw,22px); font-weight:500; }
+  ul { list-style:none; margin:32px 0 0; padding:18px 0 0; border-top:1px solid var(--rule);
+       display:grid; grid-template-columns:repeat(2,1fr); gap:6px 20px; font-size:17px; font-weight:600; }
+  footer { width:100%; max-width:1120px; margin:0 auto; padding:20px 24px 28px; font-size:15px; font-weight:500; }
+  @media (min-width:600px) { ul { grid-template-columns:repeat(3,1fr); } }
+  @media (min-width:900px) {
+    main { grid-template-columns:300px 1fr; gap:72px; align-items:center; }
+    .mark { width:340px; margin-left:-40px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <svg class="mark" viewBox="0 0 460 460" aria-hidden="true">
+    <g class="guide">
+      <circle cx="230" cy="230" r="228"/>
+      <path d="M230 0V460M0 230H460M69 69L391 391M391 69L69 391"/>
+      <path class="dash" d="M71 0V460M389 0V460M0 71H460M0 391H460"/>
+    </g>
+    <path d="M71 78H389V237a159 159 0 0 1-318 0z" fill="none" stroke="currentColor" stroke-width="50"/>
+  </svg>
+  <div>
+    <h1>Föhr bekommt einen Bürgerplatz.</h1>
+    <p class="lead">Hier entsteht ein öffentlicher digitaler Platz für die Insel und jede ihrer zwölf Gemeinden.</p>
+    <ul aria-label="Die Gemeinden auf Föhr">
+      <li>Alkersum</li><li>Borgsum</li><li>Dunsum</li><li>Midlum</li>
+      <li>Nieblum</li><li>Oevenum</li><li>Oldsum</li><li>Süderende</li>
+      <li>Utersum</li><li>Witsum</li><li>Wrixum</li><li>Wyk auf Föhr</li>
+    </ul>
+  </div>
+</main>
+<footer>Bürgerplatz</footer>
+</body>
+</html>
